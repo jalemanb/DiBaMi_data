@@ -1,4 +1,4 @@
-# DiBaMi Experiment Dataset
+# DiBaMi Experiment Data
 
 <p align="center">
   <img src="resources/robots.png" alt="DiBaMi experiment at Minden railway station" width="600">
@@ -12,6 +12,9 @@ The Digitaler Bahnhof Minden (DiBaMi) study examined how participants experience
 
 ### Participants' Videos 
 
-### Participants' Data 
+Video recordings of the experiment for each participant can be accessed and requested in the following [link](https://zenodo.org/records/25090429).
+
+### Participants' Data (Rosbags)
+Rosbags recordings showcasing each experiment, are planned to be released for visualization of the experiment from a robocentric perspective.  
 
 ## Citation Information
